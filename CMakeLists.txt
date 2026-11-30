@@ -58,7 +58,7 @@ set(THERMORNA_VIENNARNA ON CACHE BOOL "" FORCE)
 set(THERMORNA_RNASTRUCTURE OFF CACHE BOOL "" FORCE)
 FetchContent_Declare(ThermoRNA
     GIT_REPOSITORY https://github.com/TheCOBRALab/ThermoRNA.git
-    GIT_TAG        v0.2.1
+    GIT_TAG        v0.2.2
 )
 FetchContent_MakeAvailable(ThermoRNA)
 
